@@ -1,0 +1,6 @@
+transaction_id,customer_id,payment_method,amount,status
+TXN001,C001,UPI,500,Success
+TXN002,C002,Credit Card,1200,Failed
+TXN003,C003,UPI,750,Success
+TXN004,C001,Debit Card,300,Pending
+TXN005,C004,UPI,1500,Failed

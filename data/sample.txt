@@ -1,0 +1,7 @@
+Digital Payment Analytics
+
+Digital payments allow customers to make transactions using different payment methods such as UPI, credit cards, and debit cards.
+
+A transaction can have three statuses: Success, Failed, or Pending.
+
+Failed transactions can occur because of bank declines, insufficient balance, or technical errors.

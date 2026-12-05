@@ -1,0 +1,11 @@
+Digital Payment System
+
+A Successful transaction means that the payment was completed successfully.
+
+A Failed transaction means that the payment was not successfully completed.
+
+A Pending transaction means that the payment is still being processed.
+
+UPI is a digital payment method used for instant bank-to-bank transactions.
+
+Net Banking allows users to make payments through their bank's online banking system.
